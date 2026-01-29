@@ -1,0 +1,19 @@
+{
+    "name": "raa-shop-public",
+    "version": "1.0.0",
+    "description": "RA.a Shop - Site Public",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "keywords": [
+        "ecommerce",
+        "public",
+        "shop"
+    ],
+    "author": "Oyoki",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.22.1"
+    }
+}

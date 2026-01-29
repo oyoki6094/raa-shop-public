@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RA.a shop - L'élégance à chaque pas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo-section">
+        <img src="images/logo.png" alt="RA.a shop" class="header-logo" onerror="this.style.display='none'">
+        <div>
+          <h1>RA.a shop</h1>
+          <p>L'élégance à chaque pas</p>
+        </div>
+      </div>
+      <button class="info-btn" onclick="openInfoModal()" title="À propos de la boutique">ℹ️</button>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="🔍 Rechercher un produit..." id="globalSearch">
+    </div>
+  </header>
+  
+  <main class="main-content">
+    <div class="loading" id="loading">Chargement...</div>
+    <div class="categories-container" id="categoriesContainer"></div>
+  </main>
+  
+  <!-- Modal Infos Boutique -->
+  <div class="modal" id="infoModal">
+    <div class="modal-content">
+      <span class="close" onclick="closeInfoModal()">&times;</span>
+      <div class="modal-header">
+        <img src="images/logo.png" alt="RA.a shop" class="modal-logo" onerror="this.style.display='none'">
+        <h2>RA.a shop</h2>
+        <p class="slogan">L'élégance à chaque pas</p>
+      </div>
+      
+      <div class="info-section">
+        <h3>🕐 Horaires</h3>
+        <p><strong>Disponible 7j/7 et 24h/24</strong></p>
+        <p>Nous sommes toujours à votre service, tous les jours et à toute heure !</p>
+      </div>
+      
+      <div class="info-section guarantee">
+        <h3>✨ Notre Engagement</h3>
+        <p><strong>Satisfait ou Remboursé !</strong></p>
+        <p>Achetez en toute confiance. La qualité de nos produits est notre priorité. Si vous n'êtes pas entièrement satisfait, nous vous remboursons sans condition.</p>
+      </div>
+      
+      <div class="info-section contact">
+        <h3>📞 Plus d'informations ?</h3>
+        <p>Contactez-nous sur WhatsApp</p>
+        <a href="https://wa.me/237659930784" class="contact-btn whatsapp" target="_blank">
+          💬 Contacter sur WhatsApp
+        </a>
+        <a href="tel:+237659930784" class="contact-btn phone">
+          📞 Appeler maintenant
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <footer class="footer">
+    <p>📞 Contact : <a href="tel:+237659930784" id="phoneLink">+237 6 59 93 07 84</a></p>
+    <p>💬 WhatsApp : <a href="https://wa.me/237659930784" id="whatsappLink">+237 6 59 93 07 84</a></p>
+    <hr>
+    <p>© Oyoki 2025 - Tous droits réservés</p>
+    <p><strong>RA.a shop</strong></p>
+  </footer>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
